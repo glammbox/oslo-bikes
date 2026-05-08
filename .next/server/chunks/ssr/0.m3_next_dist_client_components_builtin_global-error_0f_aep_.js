@@ -1,0 +1,3 @@
+module.exports=[10461,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(51843);a.n(d("[project]/.openclaw/workspace/clients/oslo-bikes/v1.0/build/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},30861,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(51843);a.n(d("[project]/.openclaw/workspace/clients/oslo-bikes/v1.0/build/node_modules/next/dist/client/components/builtin/global-error.js"))},96411,a=>{"use strict";a.i(10461);var b=a.i(30861);a.n(b)},72572,a=>{a.n(a.i(96411))}];
+
+//# sourceMappingURL=0.m3_next_dist_client_components_builtin_global-error_0f_aep_.js.map

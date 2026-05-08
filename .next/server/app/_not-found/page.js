@@ -1,0 +1,12 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__01nrb~.._.js")
+R.c("server/chunks/ssr/0.m3_next_dist_esm_build_templates_app-page_0z5lq6f.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0mtnxt3._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0s4deob._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0c89893._.js")
+R.c("server/chunks/ssr/0.m3_next_dist_client_components_0djg9b2._.js")
+R.c("server/chunks/ssr/0.m3_next_dist_client_components_builtin_forbidden_01txuhn.js")
+R.c("server/chunks/ssr/0.m3_next_dist_client_components_builtin_unauthorized_0hgy6ws.js")
+R.c("server/chunks/ssr/086o_oslo-bikes_v1_0_build__next-internal_server_app__not-found_page_actions_0lj3mhp.js")
+R.m(9074)
+module.exports=R.m(9074).exports
